@@ -1,0 +1,61 @@
+-- create database univercity_db;
+use univercity_db;
+-- create table students(
+-- id int auto_increment primary key,
+-- fullname varchar(255) not null,
+-- email varchar(255) unique not null,
+-- age int not null,
+-- check(age>16)
+-- );
+-- describe students;
+-- create table teachers(
+-- id int auto_increment primary key,
+-- fullname varchar(255) not null,
+-- department varchar(255) not null
+-- );
+-- describe teachers;
+-- create table courses(
+-- id  int primary key auto_increment,
+-- teacher_id int references teachers(id),
+-- credits int,
+-- check(1<=credits<=6)
+-- );
+-- describe courses;
+-- create table enrollments(
+-- student_id int references students(id),
+-- course_id int references cources(id),
+-- grade int,
+-- check(0<= grade <= 100)
+-- )
+-- describe enrollments;
+-- alter table students add phone_number varchar(20);
+-- rename table teachers to instructors;
+-- show tables;
+-- alter table students drop column phone_number;
+-- drop table enrollments;
+-- create table enrollments(
+-- student_id int references students(id),
+-- course_id int references cources(id),
+-- grade int,
+-- check(0<= grade <= 100)
+-- ) 
+-- SELECT s.fullname, c.id AS course_id
+-- FROM students s
+-- JOIN enrollments e ON s.id = e.student_id
+-- JOIN courses c ON e.course_id = c.id;
+
+-- SELECT s.fullname AS student_name,
+--        i.fullname AS instructor_name
+-- FROM students s
+-- JOIN enrollments e ON s.id = e.student_id
+-- JOIN courses c ON e.course_id = c.id
+-- JOIN instructors i ON c.teacher_id = i.id;
+-- SELECT s.fullname,
+--        AVG(e.grade) AS average_grade
+-- FROM students s
+-- JOIN enrollments e ON s.id = e.student_id
+-- GROUP BY s.id, s.fullname;
+-- SELECT c.id AS course_id
+-- FROM courses c
+-- LEFT JOIN enrollments e ON c.id = e.course_id
+-- WHERE e.student_id IS NULL;
