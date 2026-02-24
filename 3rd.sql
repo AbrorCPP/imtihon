@@ -1,0 +1,21 @@
+-- create database cource_system;
+use cource_system;
+-- create table students(
+-- id int auto_increment primary key,
+-- fullname varchar(255) not null,
+-- phone varchar(255) unique,
+-- age int not null,
+-- check(age>15)
+-- )
+-- create table cources(
+-- id int primary key,
+-- c_name varchar(255) not null,
+-- max_students int,
+-- check(max_students>0),
+-- price int not null
+-- )
+-- create table enrollments(
+-- student_id int references students(id),
+-- cource_id int references cources(id),
+-- created_at timestamp default current_timestamp
+-- )
